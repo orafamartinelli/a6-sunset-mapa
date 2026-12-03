@@ -1,6 +1,6 @@
 {
  "fonte": "Q2 Ingressos (seats.io)",
- "atualizado": "2026-12-02T08:25:18.890Z",
+ "atualizado": "2026-12-03T13:03:27.212Z",
  "lugares": {
   "c19": {
    "s": "vendido",
@@ -35,7 +35,7 @@
    "p": 12
   },
   "c25": {
-   "s": "reservado",
+   "s": "vendido",
    "p": 12
   },
   "b100": {
@@ -471,7 +471,7 @@
    "p": 12
   },
   "c4": {
-   "s": "reservado",
+   "s": "vendido",
    "p": 12
   },
   "b39": {
@@ -575,7 +575,7 @@
    "p": 6
   },
   "b105": {
-   "s": "reservado",
+   "s": "vendido",
    "p": 6
   },
   "b46": {
